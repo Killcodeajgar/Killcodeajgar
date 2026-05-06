@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Killcodeajgar | Bioinformatics & Python</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">&lt;Ajgar /&gt;</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="dnaCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hi there, I'm</p>
+      <h1 class="hero-name">Killcodeajgar</h1>
+      <p class="hero-tagline">
+        Python learner &amp; aspiring <span class="accent">Bioinformatician</span>
+      </p>
+      <p class="hero-sub">
+        Exploring the intersection of code and biology — from sequences to statistics.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm passionate about using programming to solve biological problems.
+            Currently levelling up my <strong>Python</strong> skills and diving deep into
+            the world of <strong>bioinformatics</strong> and <strong>biostatistics</strong>.
+          </p>
+          <p>
+            I believe that code has the power to accelerate discoveries in life sciences —
+            from analysing genomic data to building tools that make research more accessible.
+          </p>
+          <p>
+            Always learning, always curious. Open to collaborating on Python projects that
+            bridge computing and biology.
+          </p>
+          <div class="about-badges">
+            <span class="badge">🧬 Bioinformatics</span>
+            <span class="badge">📊 Biostatistics</span>
+            <span class="badge">🐍 Python</span>
+            <span class="badge">🔬 Life Sciences</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-icon">🐍</span>
+              <span class="stat-label">Currently learning</span>
+              <span class="stat-value">Python</span>
+            </div>
+            <div class="stat">
+              <span class="stat-icon">🧬</span>
+              <span class="stat-label">Focus area</span>
+              <span class="stat-value">Bioinformatics</span>
+            </div>
+            <div class="stat">
+              <span class="stat-icon">📈</span>
+              <span class="stat-label">Also into</span>
+              <span class="stat-value">Biostatistics</span>
+            </div>
+            <div class="stat">
+              <span class="stat-icon">🤝</span>
+              <span class="stat-label">Open to</span>
+              <span class="stat-value">Collaborate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <p class="section-sub">Building my toolkit one line at a time</p>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <p>Core programming language. Working with scripts, data manipulation, and scientific libraries.</p>
+          <div class="skill-tags">
+            <span>NumPy</span><span>Pandas</span><span>Matplotlib</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🧬</div>
+          <h3>Bioinformatics</h3>
+          <p>Sequence analysis, genomic data processing, and biological database querying.</p>
+          <div class="skill-tags">
+            <span>BioPython</span><span>FASTA/FASTQ</span><span>BLAST</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📊</div>
+          <h3>Biostatistics</h3>
+          <p>Statistical analysis applied to biological and clinical datasets.</p>
+          <div class="skill-tags">
+            <span>SciPy</span><span>Statsmodels</span><span>R basics</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Dev Tools</h3>
+          <p>Version control and collaborative development practices.</p>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span><span>VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Things I'm building and exploring</p>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🧬</span>
+            <div class="project-links">
+              <a href="https://github.com/Killcodeajgar" target="_blank" rel="noopener" title="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Coming Soon</h3>
+          <p>Working on Python projects in bioinformatics and biostatistics. Check back soon!</p>
+          <div class="project-tags">
+            <span>Python</span><span>BioPython</span>
+          </div>
+        </div>
+
+        <div class="project-card project-card--add">
+          <div class="add-icon">+</div>
+          <p>More projects on the way.</p>
+          <a href="https://github.com/Killcodeajgar" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+            View GitHub
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-sub">
+        Interested in collaborating on Python, bioinformatics, or biostatistics projects?
+        I'd love to hear from you.
+      </p>
+      <div class="contact-grid">
+        <a href="https://github.com/Killcodeajgar" target="_blank" rel="noopener" class="contact-card">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+          <small>@Killcodeajgar</small>
+        </a>
+        <a href="mailto:your@email.com" class="contact-card">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>Email</span>
+          <small>Say hello</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Built with curiosity &amp; Python love &mdash; &copy; 2026 Killcodeajgar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
