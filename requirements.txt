@@ -1,0 +1,14 @@
+# Gene Sequence Lookup — Python dependencies
+#
+# Install all at once:  pip install -r requirements.txt
+#
+# biopython  — Biopython provides Bio.Entrez (NCBI API client) and Bio.SeqIO
+#              (parser for GenBank/FASTA formats). The de facto standard library
+#              for computational biology in Python.
+#
+# requests   — HTTP library for the UniProt REST API call. The standard choice
+#              for HTTP in Python: cleaner than urllib, no async complexity needed
+#              for a single-threaded CLI tool.
+
+biopython>=1.81
+requests>=2.28
